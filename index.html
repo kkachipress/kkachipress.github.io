@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Botta Lee | Kkachi Press — Cozy Korean Coloring &amp; Bilingual Books</title>
+  <meta name="description" content="Official links from Botta Lee & Kkachi Press: grab a FREE 3-page Cozy Korea coloring pack, explore Cozy Seoul & Tiny Korea coloring books, and browse Tales of Korea on Amazon." />
+
+  <!-- Open Graph / Social Share -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kkachipress.github.io/" />
+  <meta property="og:title" content="Botta Lee | Kkachi Press — Cozy Korean Coloring &amp; Stories" />
+  <meta property="og:description" content="Download your FREE 3-page Cozy Korea coloring sample pack and explore all Botta Lee books on Amazon." />
+  <meta property="og:image" content="https://kkachipress.github.io/assets/og_preview.jpg" />
+
+  <link rel="icon" type="image/png" href="./assets/kkachi_crest.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-cream: #faf4e8;
+      --bg-card: #ffffff;
+      --bg-mint: #dff1e7;
+      --bg-mint-border: #a7cfba;
+      --ink: #33251e;
+      --ink-soft: #64554b;
+      --terracotta: #b85a43;
+      --forest: #2a4b40;
+      --gold-line: #e2d5c1;
+      --shadow: 0 8px 24px rgba(51, 37, 30, 0.07);
+      --shadow-hover: 0 12px 30px rgba(51, 37, 30, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, #fffdf8 0%, transparent 45%),
+        radial-gradient(circle at 88% 18%, #eef7f2 0%, transparent 40%),
+        var(--bg-cream);
+      color: var(--ink);
+      min-height: 100vh;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 40px 20px 56px;
+    }
+
+    /* Profile Header */
+    .profile {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .avatar-box {
+      position: relative;
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 16px;
+    }
+
+    .avatar {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--terracotta);
+      box-shadow: var(--shadow);
+      background: #fff;
+    }
+
+    .crest {
+      position: absolute;
+      right: -6px;
+      bottom: -4px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #fff;
+      border: 2px solid var(--terracotta);
+      padding: 4px;
+      box-shadow: 0 4px 10px rgba(51, 37, 30, 0.14);
+      object-fit: contain;
+    }
+
+    h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .tagline {
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      max-width: 390px;
+      margin: 0 auto 16px;
+    }
+
+    .social-row {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .pill-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid var(--gold-line);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      box-shadow: 0 2px 8px rgba(51, 37, 30, 0.05);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .pill-link:hover {
+      transform: translateY(-2px);
+      border-color: var(--terracotta);
+      box-shadow: 0 6px 16px rgba(51, 37, 30, 0.1);
+    }
+
+    /* Stack Sections */
+    .section-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      margin: 26px 0 10px 4px;
+    }
+
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      background: var(--bg-card);
+      border: 1.5px solid var(--gold-line);
+      border-radius: 18px;
+      padding: 13px 16px 13px 13px;
+      margin-bottom: 12px;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: var(--shadow);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--terracotta);
+    }
+
+    .card-freebie {
+      background: linear-gradient(135deg, #e7f5ee 0%, #d8eee2 100%);
+      border-color: var(--bg-mint-border);
+    }
+
+    .card-freebie:hover {
+      border-color: var(--forest);
+    }
+
+    .card-primary {
+      background: var(--forest);
+      border-color: var(--forest);
+      color: #fff;
+      justify-content: center;
+      text-align: center;
+      padding: 16px 20px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      gap: 10px;
+    }
+
+    .card-primary:hover {
+      background: #223e35;
+      border-color: #223e35;
+    }
+
+    .thumb {
+      width: 68px;
+      height: 68px;
+      border-radius: 12px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid rgba(51, 37, 30, 0.1);
+      background: #fff;
+    }
+
+    .thumb-book {
+      width: 60px;
+      height: 76px;
+      border-radius: 9px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+
+    .badge-free { background: var(--forest); color: #fff; }
+    .badge-live { background: #b85a43; color: #fff; }
+    .badge-new  { background: #2a4b40; color: #fff; }
+    .badge-soon { background: #ede4d4; color: #5c4d42; }
+
+    .card-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      line-height: 1.28;
+      margin-bottom: 2px;
+    }
+
+    .card-sub {
+      font-size: 0.81rem;
+      color: var(--ink-soft);
+      line-height: 1.35;
+    }
+
+    .arrow {
+      font-size: 1.15rem;
+      color: var(--ink-soft);
+      flex-shrink: 0;
+      font-weight: 600;
+    }
+
+    .card-freebie .arrow { color: var(--forest); }
+
+    footer {
+      text-align: center;
+      margin-top: 34px;
+      font-size: 0.79rem;
+      color: var(--ink-soft);
+    }
+
+    footer a {
+      color: var(--terracotta);
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="profile">
+      <div class="avatar-box">
+        <img class="avatar" src="./assets/avatar.jpg" alt="Botta Lee portrait" />
+        <img class="crest" src="./assets/kkachi_crest.png" alt="Kkachi Press magpie crest" />
+      </div>
+      <h1>Botta Lee &middot; Kkachi Press</h1>
+      <p class="tagline">Cozy Korean Coloring Books, Hangul Workbooks &amp; Bilingual Folktales</p>
+      <div class="social-row">
+        <a class="pill-link" href="https://www.instagram.com/botta.lee_kkachipress/" target="_blank" rel="noopener">Instagram &middot; @botta.lee_kkachipress</a>
+        <a class="pill-link" href="https://www.amazon.com/author/bottaleebook" target="_blank" rel="noopener">Amazon Author Page</a>
+      </div>
+    </header>
+
+    <div class="section-label">Free Welcome Gift</div>
+    <a class="card card-freebie" href="./downloads/Kkachi_Press_Free_Cozy_Korea_Coloring_Sample.pdf" download>
+      <img class="thumb" src="./assets/freebie_thumb.jpg" alt="Free Cozy Korea Coloring Sample" />
+      <div class="card-body">
+        <span class="badge badge-free">Free Printable PDF</span>
+        <div class="card-title">Free 3-Page Cozy Korea Coloring Pack</div>
+        <div class="card-sub">2 Tiny Korea isometric cuts + 1 Cozy Seoul Hangul sheet &middot; Print at home!</div>
+      </div>
+      <span class="arrow" aria-hidden="true">&darr;</span>
+    </a>
+
+    <div class="section-label">Shop on Amazon</div>
+    <a class="card card-primary" href="https://www.amazon.com/stores/Botta-Lee/author/B0HV234TJN/allbooks" target="_blank" rel="noopener">
+      <span>Browse All Kkachi Press Books on Amazon</span>
+      <span aria-hidden="true">&rsaquo;</span>
+    </a>
+
+    <div class="section-label">Featured Series</div>
+
+    <a class="card" href="https://www.amazon.com/stores/Botta-Lee/author/B0HV234TJN/allbooks" target="_blank" rel="noopener">
+      <img class="thumb thumb-book" src="./assets/cover_cozy_seoul.jpg" alt="Cozy Seoul Cover" />
+      <div class="card-body">
+        <span class="badge badge-live">Live on Amazon</span>
+        <div class="card-title">Cozy Seoul: Learn Hangul &amp; Color</div>
+        <div class="card-sub">14-day Korean alphabet practice + 20 Bold &amp; Easy cuts (Book 1)</div>
+      </div>
+      <span class="arrow" aria-hidden="true">&rsaquo;</span>
+    </a>
+
+    <a class="card" href="https://www.amazon.com/stores/Botta-Lee/author/B0HV234TJN/allbooks" target="_blank" rel="noopener">
+      <img class="thumb" src="./assets/cover_tales_vol01.jpg" alt="Tales of Korea Vol 1 Cover" />
+      <div class="card-body">
+        <span class="badge badge-live">Books 1&ndash;5 Live</span>
+        <div class="card-title">Tales of Korea: Bilingual Folktales</div>
+        <div class="card-sub">English&ndash;Korean picture books in serene Minhwa style (Ages 3&ndash;8)</div>
+      </div>
+      <span class="arrow" aria-hidden="true">&rsaquo;</span>
+    </a>
+
+    <a class="card" href="https://www.amazon.com/author/bottaleebook" target="_blank" rel="noopener">
+      <img class="thumb" src="./assets/cover_tiny_korea.jpg" alt="Tiny Korea Cozy Corners Cover" />
+      <div class="card-body">
+        <span class="badge badge-new">New This Week</span>
+        <div class="card-title">Tiny Korea: Cozy Corners Vol. 1</div>
+        <div class="card-sub">40 cute isometric Korean rooms, cafes &amp; mini shops &middot; 8.5 &times; 8.5 in</div>
+      </div>
+      <span class="arrow" aria-hidden="true">&rsaquo;</span>
+    </a>
+
+    <a class="card" href="https://www.amazon.com/author/bottaleebook" target="_blank" rel="noopener">
+      <img class="thumb thumb-book" src="./assets/cover_cozy_busan.jpg" alt="Cozy Busan Cover" />
+      <div class="card-body">
+        <span class="badge badge-soon">Coming This Week</span>
+        <div class="card-title">Cozy Busan (Cozy Korea Book 2)</div>
+        <div class="card-sub">Korean travel phrases, numbers &amp; 20 coastal scenes &middot; Follow for launch!</div>
+      </div>
+      <span class="arrow" aria-hidden="true">&rsaquo;</span>
+    </a>
+
+    <footer>
+      &copy; Kkachi Press &middot; Illustrated by Botta Lee<br />
+      Share your colored pages: <a href="https://www.instagram.com/botta.lee_kkachipress/" target="_blank" rel="noopener">@botta.lee_kkachipress</a>
+    </footer>
+  </main>
+</body>
+</html>
